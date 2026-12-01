@@ -2,7 +2,7 @@
 
 ## 🎓 About Me
 
-- 🐊 Fourth-year Computer Science Ph.D. student at the University of Florida
+- 🐊 Fifth-year Computer Science Ph.D. student at the University of Florida
 - 🥼 Member of the INDIE Lab, advised by Dr. Eric Ragan
 - 🎮 Games Innovation Lab @ NYU Collaborator - Researching procedural content generation, artificial intelligence, game development, and computer science education
 - 📚 Committed to supporting digital and AI literacy efforts for everyone
